@@ -11,7 +11,7 @@
 
 ### Требования
 - Java 11+
-- Maven 3.6+
+
 
 ### Команды запуска
 
@@ -19,15 +19,3 @@
 # Клонирование репозитория
 git clone https://github.com/Biwlw123/pz2.git
 cd pz2
-
-# Сборка проекта
-mvn clean compile
-
-# Запуск основной программы
-mvn exec:java -Dexec.mainClass="com.pz2.Main"
-
-# Запуск тестов
-mvn test
-
-# Создание JAR файла
-mvn clean package
